@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko" data-portfolio-finalized="true"><head>
-<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="김성렬 Software QA Engineer 포트폴리오. 테스트 설계·리딩, 테스트 자동화 개발, 대용량 로그 분석 및 배포 운영."><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="김성렬 QA 포트폴리오"><meta property="og:description" content="Software QA Engineer 포트폴리오"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230583F1'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EQA%3C/text%3E%3C/svg%3E"><title>김성렬 | Software QA Engineer 포트폴리오</title><style>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="김성렬 Software QA Engineer 포트폴리오. 초기 검증 체계 구축, 대용량 로그 분석, 테스트 자동화 및 배포 운영."><meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="김성렬 QA 포트폴리오"><meta property="og:description" content="Software QA Engineer 포트폴리오"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230583F1'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EQA%3C/text%3E%3C/svg%3E"><title>김성렬 | Software QA Engineer 포트폴리오</title><style>
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
 :root{--ink:#17233b;--body:#485469;--muted:#667388;--blue:#2563eb;--pale:#f2f5fa;--white:#fff;--border:#dfe6f2}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:94px}
@@ -11,7 +11,7 @@ p,h1,h2,h3,h4,ul,figure,dl{margin:0}button,a{-webkit-tap-highlight-color:transpa
 .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid #eef2f8}
 .site-header .wrap{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{font-size:19px;font-weight:800;white-space:nowrap}.brand span{font-size:12px;color:var(--muted);margin-left:12px;font-weight:600}
-nav{display:flex;gap:28px;font-size:14px;color:var(--body);font-weight:600}
+nav{display:flex;align-items:center;gap:clamp(12px,2vw,26px);font-size:14px;color:var(--body);font-weight:600}
 .eyebrow{font-size:12px;letter-spacing:.14em;color:var(--blue);font-weight:700;line-height:1.6}
 .hero{padding:64px 0 54px;background:linear-gradient(120deg,#fff 35%,#f1f5fd 100%)}
 .hero-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:70px;align-items:center}
@@ -22,7 +22,7 @@ nav{display:flex;gap:28px;font-size:14px;color:var(--body);font-weight:600}
 .motif{position:absolute;inset:0;pointer-events:none}.motif i{position:absolute;width:140px;height:140px;border-radius:50%;opacity:.45}.motif i:nth-child(1){background:#bdc1e9;left:-22px;top:-10px}.motif i:nth-child(2){background:#bdd2f3;right:-22px;top:38px}.motif i:nth-child(3){background:#bddfeb;left:-30px;bottom:14px}.motif i:nth-child(4){background:#cae9e3;right:-10px;bottom:-10px}
 .hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 .hero-stats>div{padding:22px 20px;background:#edf2fa;border-radius:12px}
-.hero-stats strong{font-size:21px;line-height:1.45;letter-spacing:-.035em;min-height:54px;display:flex;align-items:flex-start;font-weight:800;color:var(--ink)}
+.hero-stats strong{font-size:20px;line-height:1.45;letter-spacing:-.035em;min-height:54px;display:flex;align-items:flex-start;font-weight:800;color:var(--ink)}
 .hero-stats span{display:block;color:var(--muted);font-size:13px;line-height:1.7;margin-top:6px}
 .content-section{padding:78px 0}.section-heading{margin-bottom:34px;max-width:780px}.section-heading h2{font-size:32px;font-weight:800;line-height:1.3;letter-spacing:-.035em;margin:6px 0 10px}.section-heading>p:last-child{color:var(--muted);font-size:15.5px}
 .section-career{background:var(--pale)}.job{display:grid;grid-template-columns:235px minmax(0,1fr);gap:48px;padding:30px 0}.job+.job{margin-top:18px;border-top:1px solid var(--border)}
@@ -31,17 +31,23 @@ nav{display:flex;gap:28px;font-size:14px;color:var(--body);font-weight:600}
 .job-meta h3{font-size:24px;line-height:1.4;font-weight:800;letter-spacing:-.03em}.job-meta .position{font-size:14px;color:var(--muted);margin-top:6px;font-weight:600}
 .job-content h4{font-size:17.5px;line-height:1.55;font-weight:700;margin-bottom:15px}.job-content ul{padding:0;list-style:none}.job-content li{color:var(--body);font-size:15px;line-height:1.8;margin-top:11px}.job-content li b{color:var(--ink);font-weight:700;margin-right:6px}
 
-/* 프로젝트 카드 (접힘 제거, 본인 역할·기여도 상단 배지 명시) */
-.project{background:var(--pale);padding:34px 38px;border-radius:16px;border:1px solid #e5ebf5}.project+.project{margin-top:26px}.project-intro{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:44px;align-items:start;padding-bottom:22px;border-bottom:1px solid var(--border)}
+/* 프로젝트 그룹 및 카드 */
+.project-group{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;color:var(--ink);margin:46px 0 18px;letter-spacing:-.025em}
+.section-heading+.project-group{margin-top:8px}
+.project-group span{font-size:12px;font-weight:700;color:var(--blue);background:#eff6ff;border:1px solid #bfdbfe;padding:3px 10px;border-radius:999px;letter-spacing:.04em}
+.project{background:var(--pale);padding:34px 38px;border-radius:16px;border:1px solid #e5ebf5}.project+.project{margin-top:24px}.project-intro{display:grid;grid-template-columns:minmax(0,1fr) 252px;gap:44px;align-items:start;padding-bottom:22px;border-bottom:1px solid var(--border)}
 .project-context{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:10px}
 .project-num{font-size:13px;color:var(--blue);font-weight:800}
 .role-pill{background:#dbeafe;color:#1e40af;font-weight:700;padding:2px 9px;border-radius:5px;font-size:12px}
-.project h3{font-size:25px;line-height:1.35;font-weight:800;letter-spacing:-.03em}.project-summary{font-size:15px;color:var(--body);margin-top:14px;line-height:1.85}
-.outcomes{display:flex;flex-direction:column;gap:16px;padding-top:4px}.outcomes strong{display:block;color:var(--blue);font-size:22px;line-height:1.35;letter-spacing:-.03em;font-weight:800}.outcomes span{display:block;font-size:12px;color:var(--muted);margin-top:3px}
-.project-body{padding-top:18px;max-width:880px}.project-body h4{font-size:16px;margin:18px 0 8px;font-weight:800;color:var(--ink)}.project-body h4:first-child{margin-top:0}.project-body p,.project-body li{color:var(--body);font-size:15px;line-height:1.82}.project-body ul:not(.tags){padding-left:20px}.project-body ul:not(.tags) li+li{margin-top:6px}.project-body li b{color:var(--ink)}
+.project h3{font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.03em}.project-summary{font-size:15px;color:var(--body);margin-top:14px;line-height:1.85}
+.outcomes{display:flex;flex-direction:column;gap:16px;padding-top:4px}.outcomes strong{display:block;color:var(--blue);font-size:21px;line-height:1.35;letter-spacing:-.03em;font-weight:800}.outcomes span{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.project-body{padding-top:18px;max-width:880px}.project-body h4{font-size:15.5px;margin:18px 0 8px;font-weight:800;color:var(--ink)}.project-body h4:first-child{margin-top:0}.project-body p,.project-body li{color:var(--body);font-size:15px;line-height:1.82}.project-body ul:not(.tags){padding-left:20px}.project-body ul:not(.tags) li+li{margin-top:6px}.project-body li b{color:var(--ink)}
 .tags{padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:20px}.tags li{margin:0;background:#e4eaf4;color:#475569;border-radius:5px;padding:4px 10px;font-size:12px;line-height:1.5;font-weight:600}
 
 .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.small-card{padding:28px 30px;background:var(--pale);border-radius:12px}.card-no{font-size:12px;color:var(--blue);font-weight:700}.small-card h3{font-size:22px;line-height:1.4;font-weight:800;margin:10px 0 5px;letter-spacing:-.025em}.small-card p{font-size:15px;color:var(--body);line-height:1.85}
+.small-card.featured{grid-column:1/-1}
+.featured-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
+.featured-layout .personal-gallery{margin-top:0}
 .section-personal{background:var(--pale)}.section-personal .small-card{background:white;border:1px solid #e5ebf5}.section-personal .section-heading{margin-bottom:20px}.section-personal .wrap>p{font-size:15px;color:var(--body);max-width:850px}.section-personal .wrap>h4{font-size:20px;margin:40px 0 18px;color:var(--ink);font-weight:800}
 .section-personal .small-card .card-subtitle{font-size:13.5px;color:var(--blue);line-height:1.6;margin-bottom:15px;font-weight:700}
 .section-personal .small-card .card-description{font-size:14.5px;line-height:1.82}
@@ -72,7 +78,8 @@ button:focus-visible,.gallery-open:focus-visible{outline:3px solid #8cacee;outli
 
 .skill-row{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;padding:18px 0;border-bottom:1px solid #eef2f8}.skill-row:last-child{border-bottom:none}.skill-row h3{font-size:16px;font-weight:700}.skill-row p{font-size:15px;color:var(--body)}
 .section-skills .wrap>h4{font-size:18.5px;color:var(--blue);margin:30px 0 8px;font-weight:800}
-footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#aebff0}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center}footer h2{font-size:26px;line-height:1.5;margin-top:6px}footer h2 span{font-size:14px;font-weight:500;color:#c6cfdf;margin-left:12px}.contact-links{display:flex;flex-direction:column;gap:5px;font-size:16px}.contact-links a:hover{color:#b8cbff}.footer-note{font-size:11px;color:#a3b0c5;margin-top:26px}
+footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#aebff0}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:center}footer h2{font-size:26px;line-height:1.5;margin-top:6px}footer h2 span{font-size:14px;font-weight:500;color:#c6cfdf;margin-left:12px}.contact-links{display:flex;flex-direction:column;gap:5px;font-size:16px}.contact-links a:hover{color:#b8cbff}
+.footer-note{font-size:11px;color:#a3b0c5;margin-top:20px}
 .hero-contact{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:24px;color:var(--body);font-size:16px}
 .hero-contact a{white-space:nowrap}.hero-contact .hero-phone{font-weight:700;color:var(--ink)}
 .section-capabilities{padding-bottom:32px}
@@ -84,11 +91,11 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
 .capability-card p{font-size:15px;line-height:1.85;color:var(--body)}
 .capability-method{margin-top:24px;max-width:960px;font-size:14.5px;line-height:1.85;color:var(--body)}
 .capability-method strong{display:block;color:var(--ink);margin-bottom:4px}
-.site-header nav{gap:clamp(12px,2vw,28px)}
+
 @media(min-width:641px) and (max-width:1050px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:900px){.hero-layout{gap:30px;grid-template-columns:minmax(0,1fr) 220px}.portrait{width:180px;height:240px}.hero h1{font-size:50px}.hero-tagline{font-size:22px}.job{grid-template-columns:195px minmax(0,1fr);gap:30px}.project-intro{grid-template-columns:minmax(0,1fr) 190px;gap:26px}.outcomes strong{font-size:20px}}
-@media(max-width:640px){html{scroll-padding-top:112px}.wrap{width:calc(100% - 40px)}.site-header .wrap{align-items:flex-start;flex-direction:column;gap:10px;padding:14px 0 12px;min-height:0}.brand{font-size:16px}.brand span{font-size:11px}nav{gap:9px;font-size:12px;width:100%;flex-wrap:wrap;justify-content:flex-start;white-space:nowrap}.hero{padding:36px 0 36px}.hero-layout{grid-template-columns:minmax(0,1fr) 92px;gap:18px;align-items:start}.hero-copy{display:contents}.hero-copy>.eyebrow{grid-column:1;grid-row:1;font-size:10px;letter-spacing:.06em;align-self:end}.hero h1{grid-column:1;grid-row:2;font-size:42px;margin:0;align-self:start}.portrait-wrap{grid-column:2;grid-row:1/3;padding:0;align-self:center}.portrait{width:90px;height:120px;border-radius:8px}.motif i{width:62px;height:62px}.hero-tagline{grid-column:1/-1;font-size:22px;margin-top:8px}.hero-description{grid-column:1/-1;font-size:15px;margin-top:0;line-height:1.9}.hero-contact{grid-column:1/-1;flex-direction:column;gap:4px;margin-top:6px;font-size:15px}.hero-stats{grid-template-columns:1fr;gap:12px;margin-top:28px}.hero-stats>div{display:block;padding:18px 20px}.hero-stats strong{font-size:19px;min-height:0;display:block}.hero-stats span{font-size:13px;margin-top:6px}.content-section{padding:48px 0}.section-heading{margin-bottom:24px}.section-heading h2{font-size:27px}.company-logo{height:26px;max-width:116px;margin-bottom:14px}.capability-grid,.card-grid,.job,.project-intro,.skill-row{grid-template-columns:1fr}.project{padding:24px 22px}.project-body .gallery-slides{height:250px}.outcomes{flex-direction:row;flex-wrap:wrap;gap:18px 24px}.footer-top{flex-direction:column;align-items:flex-start;gap:22px}}
-@media print{@page{size:A4;margin:13mm 14mm}html{scroll-behavior:auto}body{font-size:10px;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{width:100%}.site-header,.skip,.image-viewer,.gallery-controls,.gallery-enlarge{display:none!important}.hero{padding:14px 0 24px;background:white}.hero-layout{grid-template-columns:minmax(0,1fr) 120px;gap:26px}.hero h1{font-size:36px;margin:10px 0 12px}.hero-tagline{font-size:18px}.hero-description{font-size:12px;margin-top:10px;max-width:440px}.portrait{width:108px;height:144px}.motif{display:none}.hero-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.hero-stats>div{padding:12px}.hero-stats strong{font-size:13px;min-height:38px}.hero-stats span{font-size:9px}.content-section{padding:24px 0}.company-logo{height:21px;max-width:100px;margin-bottom:10px}.section-projects,.section-personal,.section-skills{break-before:page}.project+.project{break-before:page;margin-top:0}.project,.job,.capability-card,.small-card,.skill-row,footer{break-inside:avoid}}
+@media(max-width:900px){.hero-layout{gap:30px;grid-template-columns:minmax(0,1fr) 220px}.portrait{width:180px;height:240px}.hero h1{font-size:50px}.hero-tagline{font-size:22px}.job{grid-template-columns:195px minmax(0,1fr);gap:30px}.project-intro{grid-template-columns:minmax(0,1fr) 190px;gap:26px}.outcomes strong{font-size:20px}.featured-layout{grid-template-columns:1fr}}
+@media(max-width:640px){html{scroll-padding-top:112px}.wrap{width:calc(100% - 40px)}.site-header .wrap{align-items:flex-start;flex-direction:column;gap:10px;padding:14px 0 12px;min-height:0}.brand{font-size:16px}.brand span{font-size:11px}nav{gap:9px;font-size:12px;width:100%;flex-wrap:wrap;justify-content:flex-start;white-space:nowrap}.hero{padding:36px 0 36px}.hero-layout{grid-template-columns:minmax(0,1fr) 92px;gap:18px;align-items:start}.hero-copy{display:contents}.hero-copy>.eyebrow{grid-column:1;grid-row:1;font-size:10px;letter-spacing:.06em;align-self:end}.hero h1{grid-column:1;grid-row:2;font-size:42px;margin:0;align-self:start}.portrait-wrap{grid-column:2;grid-row:1/3;padding:0;align-self:center}.portrait{width:90px;height:120px;border-radius:8px}.motif i{width:62px;height:62px}.hero-tagline{grid-column:1/-1;font-size:22px;margin-top:8px}.hero-description{grid-column:1/-1;font-size:15px;margin-top:0;line-height:1.9}.hero-contact{grid-column:1/-1;flex-direction:column;gap:4px;margin-top:6px;font-size:15px}.hero-stats{grid-template-columns:1fr;gap:12px;margin-top:28px}.hero-stats>div{display:block;padding:18px 20px}.hero-stats strong{font-size:19px;min-height:0;display:block}.hero-stats span{font-size:13px;margin-top:6px}.content-section{padding:48px 0}.section-heading{margin-bottom:24px}.section-heading h2{font-size:27px}.company-logo{height:26px;max-width:116px;margin-bottom:14px}.capability-grid,.card-grid,.job,.project-intro,.skill-row,.featured-layout{grid-template-columns:1fr}.project{padding:24px 22px}.project-body .gallery-slides{height:250px}.outcomes{flex-direction:row;flex-wrap:wrap;gap:18px 24px}.footer-top{flex-direction:column;align-items:flex-start;gap:22px}}
+@media print{@page{size:A4;margin:13mm 14mm}html{scroll-behavior:auto}body{font-size:10px;line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{width:100%}.site-header,.skip,.image-viewer,.gallery-controls,.gallery-enlarge{display:none!important}.hero{padding:14px 0 24px;background:white}.hero-layout{grid-template-columns:minmax(0,1fr) 120px;gap:26px}.hero h1{font-size:36px;margin:10px 0 12px}.hero-tagline{font-size:18px}.hero-description{font-size:12px;margin-top:10px;max-width:440px}.portrait{width:108px;height:144px}.motif{display:none}.hero-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.hero-stats>div{padding:12px}.hero-stats strong{font-size:13px;min-height:38px}.hero-stats span{font-size:9px}.content-section{padding:24px 0}.company-logo{height:21px;max-width:100px;margin-bottom:10px}.section-projects,.section-personal,.section-skills{break-before:page}.project+.project{break-before:page;margin-top:0}.project-group{break-after:avoid;margin-top:16px}.project,.job,.capability-card,.small-card,.skill-row,footer{break-inside:avoid}.featured-layout{grid-template-columns:1fr}}
 </style></head><body><a class="skip" href="#main">본문으로 바로가기</a>
 <header class="site-header"><div class="wrap"><a class="brand" href="#about">김성렬<span>Software QA Engineer</span></a><nav aria-label="주요 메뉴"><a href="#capabilities">역량</a><a href="#career">경력</a><a href="#projects">업무 프로젝트</a><a href="#personal">개인 프로젝트</a><a href="#skills">기술</a></nav></div></header>
 
@@ -99,8 +106,8 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
       <div class="hero-copy">
         <p class="eyebrow">Software QA Engineer</p>
         <h1>김성렬</h1>
-        <p class="hero-tagline">테스트 설계·리딩부터 자동화 개발과 서버 배포 운영까지</p>
-        <p class="hero-description">모바일 앱, 내비게이션 단말, 온라인 배포 서버를 검증해 왔습니다. 신규 테스트 케이스 3,000건 설계와 테스터 리딩, 4,250건 규모의 자동화 스크립트 개발, 빌드 인프라 개선을 통한 배포 주기 2배 확대를 주도했습니다.</p>
+        <p class="hero-tagline">초기 검증 기준 수립부터 로그 분석과 테스트 자동화까지</p>
+        <p class="hero-description">모바일 앱, 차량용 내비게이션, 모바일 게임 LQA와 온라인 배포 서버를 검증해 왔습니다. 기준이 없던 프로젝트의 테스트 체계를 직접 설계하고, 디버그 로그 추적으로 재현 난이도가 높은 크래시를 규명했으며, 4,250건 규모의 자동화로 반복 검증과 배포 병목을 줄였습니다.</p>
         <div class="hero-contact">
           <a href="tel:01058476422" class="hero-phone">010-5847-6422</a>
           <a href="mailto:gato_kim@outlook.com">gato_kim@outlook.com</a>
@@ -112,10 +119,10 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
       </div>
     </div>
     <div class="hero-stats">
-      <div><strong>신규 TC 3,000건 설계</strong><span>모바일·토요타·CSTS 검증 체계 구축</span></div>
-      <div><strong>자동화 4,250+ 건 개발</strong><span>OpenCV·Appium·AutoHotkey 구현</span></div>
-      <div><strong>테스터 리딩 · 로그 추적</strong><span>정기 빌드 총괄 및 8만 줄 크래시 분석</span></div>
-      <div><strong>DB 배포 연 24회 → 48회</strong><span>빌드 서버 교체 건의 및 모니터링 구축</span></div>
+      <div><strong>신규 TC 3,000건 설계</strong><span>모바일 / 토요타 / CSTS 초기 기준 수립</span></div>
+      <div><strong>VOC 300건 → 50건</strong><span>Jira 결함 체계 표준화 (분기 기준)</span></div>
+      <div><strong>자동화 4,250+ 건 개발</strong><span>Appium 10대 병렬 / OpenCV 구현</span></div>
+      <div><strong>DB 배포 연 24회 → 48회</strong><span>빌드 서버 교체 건의 및 사전 감시 구축</span></div>
     </div>
   </div></section>
 
@@ -124,28 +131,28 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
     <div class="section-heading">
       <p class="eyebrow">CAPABILITIES</p>
       <h2 id="capabilities-title">검증 역량</h2>
-      <p>테스트 설계와 인력 리딩, 자동화 개발, 라이브 서버 배포 운영을 수행합니다.</p>
+      <p>검증 기준 수립, 근본 원인 추적, 투자 대비 효과를 고려한 자동화와 배포 운영을 수행합니다.</p>
     </div>
-    <p class="capability-intro">요구사항 분석을 통해 테스트 케이스를 설계하고, 다수 버전의 통합 검증과 테스터 일정을 총괄합니다. 반복 검증과 장시간 신뢰성 시험을 자동화하여 검증 커버리지와 배포 주기를 함께 끌어올립니다.</p>
+    <p class="capability-intro">단순 기능 확인에 그치지 않고, 무엇을 어떤 기준으로 검증할지 먼저 정의합니다. 결함의 재현 조건과 로그 근거를 확보해 유관 부서와 우선순위를 조율하고, 반복되는 검증 병목은 자동화와 인프라 개선으로 해결합니다.</p>
     <div class="capability-grid">
       <article class="capability-card">
-        <h3>테스트 설계 및 정기 검증 리딩</h3>
-        <p>동등 분할, 경계값, 상태 전이를 기반으로 신규 프로젝트 및 앱 테스트 케이스 3,000건을 작성했습니다. 연 4–5회 정기 빌드 검증 시 다수 버전 통합 TC(4,000–7,000건)를 운영하며 테스터 2명의 업무 분배와 산출물 검수를 총괄했습니다.</p>
+        <h3>초기 테스트 설계 및 정기 검증 리딩</h3>
+        <p>정형화된 기준이 없는 신규 프로젝트에서 기획서와 실제 동작을 대조해 동등 분할, 경계값, 상태 전이 기반 테스트 케이스 3,000건을 직접 설계했습니다. 연 4–5회 정기 빌드 검증(4,000–7,000 TC)에서 테스터 2명의 업무 분배와 결함 리포팅 품질을 총괄했습니다.</p>
       </article>
       <article class="capability-card">
-        <h3>테스트 자동화 프레임워크 및 스크립트 개발</h3>
-        <p>Python, Appium, OpenCV, AutoHotkey를 활용해 총 4,250건 이상의 테스트 자동화를 설계·개발했습니다. UI 트리가 노출되지 않는 폐쇄형 단말부터 모바일 실기기 10대 병렬 환경까지 제품 특성에 맞는 자동화를 구현합니다.</p>
+        <h3>재현 케이스 확보 및 대용량 로그 추적</h3>
+        <p>재현율이 낮은 간헐적 이슈는 실행 조건을 좁혀 반복 시험을 설계하고 로그로 원인을 증명합니다. 장시간 반복 시험과 상태 로그 대조로 통신 전환 시점 예외 처리 누락을 규명했고, 재현 스텝과 로그 첨부 기준을 표준화해 분기 VOC를 300건 이상에서 50건 이하로 줄였습니다.</p>
       </article>
       <article class="capability-card">
-        <h3>대용량 로그 추적 및 48시간 신뢰성 검증</h3>
-        <p>재현율이 낮은 간헐적 강제 종료 이슈를 30시간 반복 시험과 8만 줄 디버그 로그 대조로 규명했습니다. 전 제품군(PND·토요타·모바일)에 OCR(화면)과 STT(음성) 2채널 판정을 결합한 48시간 무인 신뢰성 시험을 구축해 운영했습니다.</p>
+        <h3>실무 효율을 고려한 테스트 자동화</h3>
+        <p>정형화된 스모크 테스트와 반복 기본검증, 장시간 무인 신뢰성 시험은 우선 자동화하고, 확보한 시간을 변수가 많은 탐색적 수동 테스트에 투입합니다. Python, Appium, OpenCV, OCR/STT를 활용해 총 4,250건 이상을 구현했습니다.</p>
       </article>
       <article class="capability-card">
-        <h3>온라인 서버 DB 배포 운영 및 인프라 개선</h3>
-        <p>Windows Server 및 Linux 환경의 정기 DB 빌드·배포와 OTA Diff 검증을 운영했습니다. 자동화 스크립트 개발과 빌드 서버 교체를 건의해 빌드 시간을 단축하고 배포 주기를 연 24회에서 48회로 2배 확대했습니다.</p>
+        <h3>서버 배포 운영 및 장애 예방</h3>
+        <p>Windows Server와 Linux 라이브 서버의 정기 DB 빌드/배포와 OTA Diff 검증을 운영했습니다. 빌드 자동화와 노후 빌드 서버 교체를 건의해 배포 주기를 연 24회에서 48회로 2배 확대했고, 리소스 사전 감시 알림으로 연간 서버 장애를 15회 이상에서 3회 미만으로 줄였습니다.</p>
       </article>
     </div>
-    <p class="capability-method"><strong>일하는 방식</strong> 측정 가능한 수치와 로그로 결함의 원인을 증명하고, 반복되는 병목은 자동화와 인프라 개선을 제안해 해결합니다.</p>
+    <p class="capability-method"><strong>일하는 방식</strong> 측정 가능한 수치와 로그로 결함의 원인을 증명하고, 반복되는 병목은 프로세스 표준화와 자동화 제안으로 구조적으로 해결합니다.</p>
   </div></section>
 
   <!-- 3. CAREER -->
@@ -153,25 +160,25 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
     <div class="section-heading">
       <p class="eyebrow">CAREER</p>
       <h2 id="career-title">경력</h2>
-      <p>제품군별 검증 총괄부터 자동화 개발, 서버 배포 운영까지 역할을 확장해 왔습니다.</p>
+      <p>모바일 게임 LQA부터 앱/단말 제품 검증 총괄, 테스트 자동화 개발, 서버 배포 운영까지 역할을 확장해 왔습니다.</p>
     </div>
 
     <article class="job">
       <div class="job-meta">
         <img class="company-logo" src="mappers.png" alt="맵퍼스 로고">
         <h3>(주)맵퍼스</h3>
-        <p class="position">품질 검증 및 자동화 / 연구원</p>
+        <p class="position">서비스개발팀 / 연구원</p>
         <p class="period">
-          <span>2021.04 ~ 2026.02 (연구원)</span>
-          <span>2017.09 ~ 2018.04 (임시직)</span>
+          <span>2021.04 – 2026.02 (연구원)</span>
+          <span>2017.09 – 2018.04 (임시직)</span>
         </p>
       </div>
       <div class="job-content">
-        <h4>내비게이션 단말·모바일 앱 검증 총괄, 테스트 자동화 개발, 온라인 서버 DB 배포 운영</h4>
+        <h4>모바일 앱과 차량용 내비게이션 검증 총괄, 테스트 자동화 개발, 온라인 서버 DB 배포 운영</h4>
         <ul>
-          <li><b>정기 검증 리딩 및 TC 설계</b> 아틀란 PND(연 5회, 7,000 TC)와 토요타 내비게이션(연 4회, 4,000 TC) 정기 빌드 검증을 총괄하며 테스터 2명을 관리했습니다. 토요타 21CY(1,600건)·CSTS(200건)와 아틀란 모바일 Android(1,200건) 등 총 3,000건의 신규 TC를 작성하고, 모바일 분기 VOC를 300건 이상에서 50건 이하로 줄였습니다.</li>
-          <li><b>테스트 자동화 개발</b> PND 정기 배포(3,000건, OpenCV·ADB), 안전운전정보 DB(250건 전체, AutoHotkey), 아틀란 모바일 기본검증(각 500건, Appium 10대 병렬) 등 총 4,250건 이상의 자동화를 설계·개발했으며, 전 제품군 48시간 무인 신뢰성 시험(OCR·STT)을 자동화했습니다.</li>
-          <li><b>서버 배포 운영 및 장애 예방</b> Windows Server·Linux 기반 온라인 서버의 DB 빌드·배포를 운영하며, 자동화와 빌드 서버 교체를 건의해 배포 주기를 연 24회에서 48회로 늘렸습니다. 서버 리소스 감시 스크립트 구축으로 연간 서버 장애를 15회 이상에서 3회 미만으로 줄였습니다.</li>
+          <li><b>초기 TC 구축 및 검증 리딩</b> 기준이 없던 아틀란 모바일 Android TC 1,200건과 토요타 21CY(1,600건)/CSTS(200건) 등 총 3,000건의 신규 TC를 작성했습니다. 아틀란 PND(7,000 TC)와 토요타(4,000 TC) 정기 빌드 검증에서 테스터 2명을 리딩하고, Jira 결함 표준화로 모바일 분기 VOC를 300건 이상에서 50건 이하로 줄였습니다.</li>
+          <li><b>테스트 자동화 개발</b> 아틀란 모바일 기본검증(각 500건, Appium 10대 병렬), PND 정기 배포(3,000건, OpenCV/ADB), 안전운전정보 DB(250건 전체, AutoHotkey) 등 총 4,250건 이상의 자동화와 전 제품군 48시간 무인 신뢰성 시험(OCR/STT)을 구축했습니다.</li>
+          <li><b>로그 분석 및 서버 배포 운영</b> 장시간 반복 시험과 디버그 로그 분석으로 연간 강제 종료를 50회 이상에서 5회 미만으로 줄였습니다. Windows Server/Linux DB 배포 자동화와 빌드 서버 교체 건의로 배포 주기를 연 24회에서 48회로 확대하고, 사전 리소스 감시로 서버 장애를 연 15회 이상에서 3회 미만으로 낮췄습니다.</li>
         </ul>
       </div>
     </article>
@@ -180,14 +187,14 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
       <div class="job-meta">
         <img class="company-logo" src="latis.png" alt="라티스글로벌커뮤니케이션스 로고">
         <h3>라티스글로벌커뮤니케이션스</h3>
-        <p class="position">게임 로컬라이징 / LQA 테스터</p>
-        <p class="period"><span>2020.12 ~ 2021.03</span></p>
+        <p class="position">LQA팀 / LQA 테스터</p>
+        <p class="period"><span>2020.12 – 2021.03</span></p>
       </div>
       <div class="job-content">
-        <h4>모바일 게임 로컬라이징 품질 검수 및 UI·연출 검증</h4>
+        <h4>모바일 게임 로컬라이징 품질 검수 및 인게임 UI/연출 검증</h4>
         <ul>
-          <li><b>원문 대조 및 문맥 검수</b> 출시 예정 모바일 게임 '코노스바 모바일 - 판타스틱 데이즈'의 일본어 원문과 한국어 번역문을 대조하며 스토리 문맥 오류, 캐릭터 말투 오역 및 미번역 텍스트를 검수했습니다.</li>
-          <li><b>인게임 UI 및 연출 확인</b> 게임 화면 내 텍스트 영역 벗어남, 줄바꿈 불량, 글자 겹침·깨짐 결함을 Jira로 리포팅하고 대화 연출과 음성 매칭을 검증했습니다.</li>
+          <li><b>원문 대조 및 문맥 검수</b> 출시 예정 모바일 게임 코노스바 모바일 - 판타스틱 데이즈의 일본어 원문과 한국어 번역문을 대조하며 스토리 문맥 오류, 캐릭터 말투 오역 및 미번역 텍스트를 검수했습니다.</li>
+          <li><b>인게임 결함 리포팅 및 재검증</b> 게임 화면 내 텍스트 영역 이탈, 줄바꿈 불량, 글자 겹침/깨짐 및 대화 연출과 음성 매칭 결함을 Jira로 리포팅하고 수정 빌드를 재검증했습니다.</li>
         </ul>
       </div>
     </article>
@@ -198,48 +205,54 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
     <div class="section-heading">
       <p class="eyebrow">PROJECTS</p>
       <h2 id="projects-title">업무 프로젝트</h2>
-      <p>리딩 및 설계·개발을 담당한 5대 핵심 실무 프로젝트입니다.</p>
+      <p>제품별 검증과 운영, 테스트 자동화와 배포 인프라 개선으로 나누어 정리했습니다.</p>
     </div>
 
-    <!-- Project 01: 아틀란 PND 내비게이션 -->
+    <h4 class="project-group"><span>PART 1</span>제품별 검증과 운영</h4>
+
+    <!-- Project 01: 아틀란 모바일 내비게이션 -->
     <article class="project" id="project-01">
       <div class="project-intro">
         <div>
           <div class="project-context">
             <span class="project-num">PROJECT 01</span>
             <span>(주)맵퍼스</span>
-            <span class="role-pill">정기 검증 총괄(테스터 2명 리딩) · 안전운전 DB 담당 · 자동화 개발</span>
+            <span class="role-pill">Android TC 1,200건 최초 구축 / Jira 표준화 / VOC 개선</span>
           </div>
-          <h3>아틀란 PND 내비게이션 정기 검증 총괄 및 자동화 개발</h3>
-          <p class="project-summary">연 5회 정기 소프트웨어·DB 빌드 검증(약 7,000 TC)과 연 24회 안전운전정보 DB 검증·배포(250 TC)를 담당했습니다. 테스터 2명의 검증 일정을 리딩하는 한편, 수동 조작에 의존하던 폐쇄형 PND 환경의 자동화를 설계·개발해 총 3,250건의 검증을 자동화했습니다.</p>
+          <h3>아틀란 모바일 내비게이션 초기 TC 구축 및 품질 체계 정착</h3>
+          <p class="project-summary">정형화된 테스트 기준 없이 운영되던 모바일 앱 프로젝트에 합류해 Android 기준 테스트 케이스 1,200건을 최초로 설계하고, 재현 스텝과 로그 첨부 기준을 통일한 Jira 결함 관리 체계를 정착시켜 분기 VOC를 300건 이상에서 50건 이하로 줄였습니다.</p>
         </div>
         <div class="outcomes">
-          <div><strong>3,000 / 7,000건</strong><span>정기 배포 자동화 개발</span></div>
-          <div><strong>250건 전체 완료</strong><span>안전운전 DB 자동화 개발</span></div>
+          <div><strong>신규 TC 1,200건</strong><span>Android 기준 최초 설계</span></div>
+          <div><strong>VOC 300건 → 50건</strong><span>분기 고객 불만 및 결함 감축</span></div>
         </div>
       </div>
       <div class="project-body">
-        <h4>담당 역할 및 실행 내용</h4>
+        <h4>검증 설계 및 실행</h4>
         <ul>
-          <li><b>연 5회 정기 SW/DB 빌드·검증 총괄:</b> 5개 버전 통합 약 7,000개 분량의 테스트 케이스를 기준으로 테스터 2명에게 항목을 분배하고, 일일 진척도와 결함 리포팅 품질을 검수했습니다.</li>
-          <li><b>PND 정기 배포 자동화 설계·개발 (3,000건):</b> 일반 자동화 프레임워크의 UI 트리 접근이 불가능한 PND 단말을 제어하기 위해 Python, OpenCV, ADB를 조합해 화면 이미지 매칭으로 좌표를 산출하고 터치 이벤트를 주입하는 파이프라인을 설계·개발했습니다.</li>
-          <li><b>연 24회 안전운전정보(카메라) DB 전담 및 자동화:</b> 격주마다 업데이트되는 안전운전정보 DB 빌드·검증·배포를 전담하며, AutoHotkey와 Batch Script로 속도 구간별 동등 분할 샘플링과 증적 캡처, 결과 메일 발송까지 250건 전체를 자동화했습니다.</li>
+          <li><b>기획서와 실동작 대조 기반 초기 TC 구축:</b> 기존 문서에 누락된 기능과 예외 조건을 실제 앱 동작과 하나씩 대조해 Android 기준 1,200건의 테스트 케이스를 처음부터 작성했습니다.</li>
+          <li><b>실시간 그래픽 클라이언트 UI 및 예외 검증:</b> 주행 상황에 따라 화면과 다층 안내 UI, 음성이 동시에 바뀌는 앱 특성을 고려해 단말/OS별 상태 전환과 예외 케이스를 중심으로 정기 릴리즈 검증을 수행했습니다.</li>
         </ul>
-        <ul class="tags"><li>Python</li><li>OpenCV</li><li>ADB</li><li>AutoHotkey</li><li>Batch Script</li><li>테스트 리딩</li><li>동등 분할 샘플링</li></ul>
+        <h4>이슈 관리 및 판단 기준</h4>
+        <ul>
+          <li><b>Jira 결함 리포팅 표준화:</b> 재현 경로, 단말/OS 버전, 로그 첨부 기준을 통일해 개발 담당자가 추가 확인 없이 즉시 원인 파악에 착수할 수 있게 개선했습니다.</li>
+          <li><b>우선순위 조율과 재발 방지:</b> 고객 제보(VOC)와 신규 결함의 영향도를 기준으로 유관 부서와 수정 우선순위를 조율하고, 재현이 확인된 사례를 회귀 검증 항목에 편입해 분기 VOC를 300건 이상에서 50건 이하로 낮췄습니다.</li>
+        </ul>
+        <ul class="tags"><li>Android TC 1,200건</li><li>테스트 계획</li><li>Jira 표준화</li><li>VOC 개선</li><li>회귀 검증</li></ul>
 
-        <figure class="personal-gallery" data-title="아틀란 PND 내비게이션 자동화">
+        <figure class="personal-gallery" data-title="아틀란 모바일 내비게이션 TC 및 결함 추적">
           <div class="gallery-slides">
-            <a class="gallery-open" href="project2.png" target="_blank" rel="noopener" data-type="image" data-caption="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화" aria-label="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화 크게 보기">
-              <img src="project2.png" alt="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화" loading="lazy" decoding="async">
+            <a class="gallery-open" href="project3_1.png" target="_blank" rel="noopener" data-type="image" data-caption="설계한 테스트 케이스 기반의 산출물 요약" aria-label="설계한 테스트 케이스 기반의 산출물 요약 크게 보기">
+              <img src="project3_1.png" alt="설계한 테스트 케이스 기반의 산출물 요약" loading="lazy" decoding="async">
               <span class="gallery-enlarge">크게 보기</span>
             </a>
-            <a class="gallery-open" href="project1.png" target="_blank" rel="noopener" data-type="image" data-caption="안전운전정보 DB 자동 검증 코드 일부분" aria-label="안전운전정보 DB 자동 검증 실행 코드 일부분 크게 보기" hidden="">
-              <img src="project1.png" alt="안전운전정보 DB 자동 검증 코드 일부분" loading="lazy" decoding="async">
+            <a class="gallery-open" href="project3_2.png" target="_blank" rel="noopener" data-type="image" data-caption="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면" aria-label="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면 크게 보기" hidden="">
+              <img src="project3_2.png" alt="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면" loading="lazy" decoding="async">
               <span class="gallery-enlarge">크게 보기</span>
             </a>
           </div>
           <figcaption>
-            <span class="gallery-caption">OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화</span>
+            <span class="gallery-caption">설계한 테스트 케이스 기반의 산출물 요약</span>
             <span class="gallery-controls">
               <button type="button" class="gallery-prev" aria-label="이전 화면">←</button>
               <span class="gallery-count" aria-live="polite">1 / 2</span>
@@ -257,54 +270,119 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
           <div class="project-context">
             <span class="project-num">PROJECT 02</span>
             <span>(주)맵퍼스</span>
-            <span class="role-pill">정기 검증 총괄(테스터 2명 리딩) · 신규 TC 1,800건 작성 · 크래시 로그 분석</span>
+            <span class="role-pill">신규 TC 1,800건 설계 / 크래시 로그 분석 / 테스터 2명 리딩</span>
           </div>
-          <h3>토요타 내비게이션 정기 검증 총괄 및 21CY·CSTS 프로젝트 수행</h3>
-          <p class="project-summary">연 4회 정기 소프트웨어·DB 빌드 검증(약 4,000 TC)을 테스터 2명과 함께 총괄 운영하고, 21CY 신규 및 CSTS 프로젝트에서 총 1,800건의 테스트 케이스를 작성했습니다. CSTS 검증 중 간헐적 강제 종료 이슈를 30시간·8만 줄 로그 분석으로 규명했습니다.</p>
+          <h3>토요타 차량용 내비게이션 신규 TC 설계, 정기 검증 리딩 및 크래시 규명</h3>
+          <p class="project-summary">연 4회 정기 소프트웨어/DB 빌드 검증(약 4,000 TC)을 테스터 2명과 함께 총괄 운영하고, 21CY 신규 및 CSTS 프로젝트에서 총 1,800건의 테스트 케이스를 작성했습니다. CSTS 검증 중 원인을 찾지 못하던 간헐적 강제 종료를 장시간 반복 시험과 디버그 로그 분석으로 해결했습니다.</p>
         </div>
         <div class="outcomes">
-          <div><strong>신규 TC 1,800건</strong><span>21CY 1,600건 · CSTS 200건 작성</span></div>
-          <div><strong>연 50회 → 5회 미만</strong><span>8만 줄 로그 분석 크래시 해결</span></div>
+          <div><strong>신규 TC 1,800건</strong><span>21CY 1,600건 / CSTS 200건</span></div>
+          <div><strong>연 50회 → 5회 미만</strong><span>상태 로그 추적 크래시 해결</span></div>
         </div>
       </div>
       <div class="project-body">
-        <h4>담당 역할 및 실행 내용</h4>
+        <h4>검증 설계 및 리딩</h4>
         <ul>
-          <li><b>연 4회 정기 SW/DB 빌드·검증 총괄:</b> 5개 버전 통합 약 4,000개 분량의 테스트 케이스 검증을 담당하며 테스터 2명의 일정 조율 및 결함 검수를 리딩했습니다.</li>
-          <li><b>21CY 신규 및 CSTS 프로젝트 TC 설계:</b> 21CY 신규 프로젝트 검증을 맡아 사양서 기반 테스트 케이스 1,600건을 설계·작성했으며, 21CY CSTS 검증에서 신규 테스트 케이스 200건을 추가 구축했습니다.</li>
-          <li><b>8만 줄 디버그 로그 분석을 통한 강제 종료 해결:</b> 토요타 CSTS 검증 도중 재현율이 낮아 원인을 찾지 못했던 간헐적 강제 종료 결함을 잡기 위해 30시간 반복 시험을 수행하고 8만 줄의 디버그 로그를 대조했습니다. 통신 상태 전환 시점의 예외 처리 누락을 규명해 개발팀 수정을 이끌어냈고, 연간 강제 종료 발생을 50회 이상에서 5회 미만으로 줄였습니다.</li>
+          <li><b>신규 프로젝트 사양서 기반 TC 설계:</b> 21CY 신규 프로젝트 검증에 참여해 사양서 요구사항과 예외 분기를 분석하며 테스트 케이스 1,600건을 작성했고, 21CY CSTS 검증에서 신규 200건을 추가 구축했습니다.</li>
+          <li><b>연 4회 정기 빌드/검증 총괄:</b> 5개 버전 통합 약 4,000 TC 운영을 맡아 테스터 2명의 일정 조율, 업무 분배 및 결함 리포팅 품질 검수를 리딩했습니다.</li>
         </ul>
-        <ul class="tags"><li>테스트 설계(1,800 TC)</li><li>테스트 리딩</li><li>로그 분석(8만 줄)</li><li>크래시 재현</li><li>Jira</li></ul>
+        <h4>근본 원인 추적 (로그 분석)</h4>
+        <ul>
+          <li><b>장시간 반복 시험 및 디버그 로그 대조:</b> 토요타 CSTS 검증 도중 재현율이 낮아 장기 미해결 상태였던 간헐적 강제 종료 결함을 잡기 위해 장시간 연속 반복 시험을 설계하고 상태 로그를 수집했습니다.</li>
+          <li><b>예외 처리 누락 규명 및 수정 반영:</b> 정상 구간과 종료 직전 구간의 타임스탬프 및 통신 상태 로그를 대조해 통신 상태 전환 시점의 예외 처리 누락을 특정했습니다. 명확한 로그 근거를 개발팀에 전달해 수정을 이끌어냈고, 연간 강제 종료 발생을 50회 이상에서 5회 미만으로 줄였습니다.</li>
+        </ul>
+        <ul class="tags"><li>신규 TC 1,800건</li><li>테스트 리딩</li><li>디버그 로그 분석</li><li>크래시 재현</li><li>Jira</li></ul>
       </div>
     </article>
 
-    <!-- Project 03: 아틀란 모바일 내비게이션 -->
+    <!-- Project 03: 아틀란 PND 내비게이션 -->
     <article class="project" id="project-03">
       <div class="project-intro">
         <div>
           <div class="project-context">
             <span class="project-num">PROJECT 03</span>
             <span>(주)맵퍼스</span>
-            <span class="role-pill">Android TC 1,200건 최초 작성 · Appium 자동화 건의 및 개발</span>
+            <span class="role-pill">정기 검증 총괄(7,000 TC / 테스터 2명 리딩) / 안전운전 DB 전담</span>
           </div>
-          <h3>아틀란 모바일 내비게이션 TC 최초 구축 및 Appium 자동화 개발</h3>
-          <p class="project-summary">정형화된 테스트 기준이 없던 모바일 앱 프로젝트에 합류해 Android 기준 테스트 케이스 1,200건을 최초로 작성하고 Jira 결함 관리 표준을 정착시켜 분기 VOC를 300건 이상에서 50건 이하로 줄였습니다. 또한 Appium 자동화 도입을 건의·개발해 반복 시험 시간을 단축했습니다.</p>
+          <h3>아틀란 전용 단말(PND) 정기 검증 총괄 및 안전운전 DB 운영</h3>
+          <p class="project-summary">연 5회 정기 소프트웨어/DB 빌드 검증(5개 버전 통합 약 7,000 TC)에서 테스터 2명의 일정과 산출물을 리딩하고, 연 24회 격주로 업데이트되는 안전운전정보(과속 카메라) DB 빌드/검증/배포(250 TC)를 전담 운영했습니다.</p>
         </div>
         <div class="outcomes">
-          <div><strong>VOC 300건 → 50건</strong><span>TC 1,200건 및 Jira 표준 정착</span></div>
-          <div><strong>16시간 → 3시간</strong><span>Appium 기본검증 각 500건 개발</span></div>
+          <div><strong>7,000 TC 리딩</strong><span>연 5회 정기 빌드 / 5개 버전</span></div>
+          <div><strong>연 24회 DB 전담</strong><span>안전운전정보 250 TC 정기 배포</span></div>
         </div>
       </div>
       <div class="project-body">
-        <h4>담당 역할 및 실행 내용</h4>
+        <h4>검증 운영 및 리딩</h4>
         <ul>
-          <li><b>Android TC 1,200건 최초 작성 및 VOC 감소:</b> 기존 기획서와 실제 앱 동작을 하나씩 비교하며 빠진 기능과 예외 조건을 정리해 Android 기준 1,200건의 테스트 케이스를 최초 구축했습니다. 재현 스텝, 단말·OS 버전, 로그 첨부 기준을 통일한 Jira 결함 관리 체계를 적용해 분기당 300건 이상 인입되던 고객 문의(VOC) 및 결함을 50건 이하로 감소시켰습니다.</li>
-          <li><b>Appium 자동화 도입 건의 및 설계·개발:</b> 매 릴리즈마다 반복되는 수동 검증 공수를 줄이기 위해 Appium 자동화 도입을 건의하고, Python과 Appium 기반 기본검증시험 각 500건을 설계·개발했습니다.</li>
-          <li><b>실기기 10대 병렬 실행 운영:</b> 다중 기기 동시 실행 환경과 자동 결과 리포트 생성을 통해 16시간 소요되던 반복 검증 시간을 3시간으로 단축했습니다.</li>
+          <li><b>다수 버전 정기 빌드 검증 총괄:</b> 연 5회 정기 배포마다 5개 버전 통합 약 7,000 TC 기준으로 테스터 2명에게 항목을 분배하고, 일일 진척도와 결함 리포팅 정확도를 검수했습니다.</li>
+          <li><b>격주 안전운전정보 DB 빌드/검증/배포 전담:</b> 속도 구간별 동등 분할 샘플링 기준을 적용해 연 24회 업데이트되는 과속 카메라 데이터의 정합성과 단말 안내 출력을 전담 검증했습니다.</li>
         </ul>
-        <ul class="tags"><li>Android TC(1,200건)</li><li>Python</li><li>Appium</li><li>ADB</li><li>병렬 실행</li><li>Jira</li><li>VOC 개선</li></ul>
+        <ul class="tags"><li>7,000 TC 운영</li><li>테스트 리딩</li><li>동등 분할 샘플링</li><li>정기 DB 배포</li><li>PND</li></ul>
+      </div>
+    </article>
 
-        <figure class="personal-gallery" data-title="아틀란 모바일 내비게이션 Appium 자동화">
+    <!-- Project 04: 코노스바 모바일 LQA -->
+    <article class="project" id="project-04">
+      <div class="project-intro">
+        <div>
+          <div class="project-context">
+            <span class="project-num">PROJECT 04</span>
+            <span>라티스글로벌커뮤니케이션스</span>
+            <span class="role-pill">모바일 게임 LQA / 원문 대조 검수 / Jira 결함 리포팅</span>
+          </div>
+          <h3>코노스바 모바일 - 판타스틱 데이즈 로컬라이징 QA</h3>
+          <p class="project-summary">출시 예정 수집형 모바일 게임의 한국어 빌드 로컬라이징 검수를 수행했습니다. 일본어 원문과 한국어 번역문 대조를 통해 스토리 문맥과 캐릭터 톤 오류를 점검하고, 인게임 UI/연출/음성 결함을 Jira로 리포팅해 수정 빌드를 재검증했습니다.</p>
+        </div>
+        <div class="outcomes">
+          <div><strong>서브컬처 게임 LQA</strong><span>출시 전 빌드 원문/UI 검수</span></div>
+          <div><strong>Jira 결함 관리</strong><span>리포팅 및 수정 빌드 재검증</span></div>
+        </div>
+      </div>
+      <div class="project-body">
+        <h4>검증 내용</h4>
+        <ul>
+          <li><b>일본어 원문 대조 및 문맥 검수:</b> 캐릭터별 어투와 세계관 용어 일관성을 기준으로 스토리 텍스트 오역, 어색한 번역, 미번역 노출 구간을 검수했습니다.</li>
+          <li><b>인게임 UI 및 연출 정합성 확인:</b> 단말 화면 비율에 따른 텍스트 영역 이탈, 줄바꿈 오류, 글자 겹침과 대화 연출/보이스 매칭 결함을 Jira에 정리하고 수정 빌드를 재확인했습니다.</li>
+        </ul>
+        <ul class="tags"><li>게임 LQA</li><li>서브컬처 RPG</li><li>원문 대조</li><li>Jira</li><li>수정 빌드 재검증</li></ul>
+      </div>
+    </article>
+
+    <h4 class="project-group"><span>PART 2</span>테스트 자동화와 배포 인프라</h4>
+
+    <!-- Project 05: 모바일 및 PND 테스트 자동화 -->
+    <article class="project" id="project-05">
+      <div class="project-intro">
+        <div>
+          <div class="project-context">
+            <span class="project-num">PROJECT 05</span>
+            <span>(주)맵퍼스</span>
+            <span class="role-pill">Appium 10대 병렬 / OpenCV 화면 인식 / 총 4,250+ 건 자동화</span>
+          </div>
+          <h3>모바일 앱 및 폐쇄형 PND 테스트 자동화 설계/개발</h3>
+          <p class="project-summary">릴리즈마다 반복되는 수동 회귀 검증 공수를 줄이기 위해 제품 제어 특성에 맞는 자동화 구조를 직접 설계하고 개발했습니다. 모바일 앱은 Appium 10대 병렬 실행으로 16시간을 3시간으로 단축했고, UI 트리 접근이 불가한 PND는 OpenCV 화면 인식 파이프라인으로 3,000건을 자동화했습니다.</p>
+        </div>
+        <div class="outcomes">
+          <div><strong>16시간 → 3시간</strong><span>모바일 회귀 시험 (동일 범위, 1명 기준)</span></div>
+          <div><strong>총 4,250+ 건</strong><span>모바일 / PND 3,000건 / DB 250건</span></div>
+        </div>
+      </div>
+      <div class="project-body">
+        <h4>구현 및 운영 내용</h4>
+        <ul>
+          <li><b>아틀란 모바일 Appium 병렬 자동화:</b> 수동 반복 검증 공수 절감을 위해 Appium 도입을 건의하고, Python/Appium 기반 기본검증시험 각 500건을 설계/개발했습니다. 실기기 10대 병렬 실행과 자동 결과 리포트를 구축해 동일 범위 1명 기준 16시간 소요되던 시험을 3시간으로 단축했습니다.</li>
+          <li><b>폐쇄형 PND 화면 인식 자동화 (3,000건):</b> 일반 프레임워크로 UI 요소를 읽을 수 없는 PND 단말을 제어하기 위해 Python, OpenCV, ADB를 조합해 화면 이미지 매칭으로 좌표를 산출하고 터치 이벤트를 주입하는 파이프라인을 구축해 정기 배포 7,000건 중 3,000건을 자동화했습니다.</li>
+          <li><b>안전운전정보 DB 자동 검증 (250건 전체):</b> AutoHotkey와 Batch Script로 속도 구간별 동등 분할 샘플링, 증적 캡처, 결과 메일 발송까지 250건 전체를 자동화했습니다.</li>
+        </ul>
+        <h4>자동화 대상 선정 기준과 수동 유지 영역</h4>
+        <ul>
+          <li><b>우선순위 기준:</b> 매 회차 반드시 반복되며 판정 기준이 명확한 기본검증과 데이터 샘플링 항목을 우선 자동화해 유지보수 비용 대비 효율을 극대화했습니다.</li>
+          <li><b>수동 검증 유지:</b> 실제 도로 주행 조건이나 네트워크 끼어들기, 신규 기획 기능의 탐색적 예외 확인은 수동 검증으로 남겨, 자동화로 확보한 시간을 고위험 결함 탐색에 투입했습니다.</li>
+        </ul>
+        <ul class="tags"><li>Python</li><li>Appium</li><li>OpenCV</li><li>ADB</li><li>AutoHotkey</li><li>Batch Script</li><li>10대 병렬 실행</li></ul>
+
+        <figure class="personal-gallery" data-title="모바일 앱 및 PND 테스트 자동화 시연">
           <div class="gallery-slides">
             <div class="gallery-open" data-src="autotest10.mp4" data-type="video" data-caption="아틀란 모바일 앱 실기기 10대 병렬 회귀 테스트 시연" aria-label="아틀란 모바일 앱 실기기 10대 병렬 회귀 테스트 시연">
               <video controls="controls" playsinline="" preload="metadata" aria-label="아틀란 모바일 앱 실기기 10대 병렬 회귀 테스트 시연">
@@ -312,12 +390,12 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
               </video>
               <button type="button" class="gallery-enlarge">크게 보기</button>
             </div>
-            <a class="gallery-open" href="project3_1.png" target="_blank" rel="noopener" data-type="image" data-caption="설계한 테스트 케이스 기반의 산출물 요약" aria-label="설계한 테스트 케이스 기반의 산출물 요약 크게 보기" hidden="">
-              <img src="project3_1.png" alt="설계한 테스트 케이스 기반의 산출물 요약" loading="lazy" decoding="async">
+            <a class="gallery-open" href="project2.png" target="_blank" rel="noopener" data-type="image" data-caption="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화" aria-label="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화 크게 보기" hidden="">
+              <img src="project2.png" alt="OpenCV 기반 PND 화면 분석 및 터치 이벤트 주입 자동화" loading="lazy" decoding="async">
               <span class="gallery-enlarge">크게 보기</span>
             </a>
-            <a class="gallery-open" href="project3_2.png" target="_blank" rel="noopener" data-type="image" data-caption="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면" aria-label="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면 크게 보기" hidden="">
-              <img src="project3_2.png" alt="결함(Fail) 발생 시 예외 케이스 로깅 및 추적 화면" loading="lazy" decoding="async">
+            <a class="gallery-open" href="project1.png" target="_blank" rel="noopener" data-type="image" data-caption="안전운전정보 DB 자동 검증 실행 결과 및 산출물" aria-label="안전운전정보 DB 자동 검증 실행 결과 및 산출물 크게 보기" hidden="">
+              <img src="project1.png" alt="안전운전정보 DB 자동 검증 실행 결과 및 산출물" loading="lazy" decoding="async">
               <span class="gallery-enlarge">크게 보기</span>
             </a>
           </div>
@@ -333,59 +411,58 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
       </div>
     </article>
 
-    <!-- Project 04: 전 제품군 신뢰성 시험 자동화 -->
-    <article class="project" id="project-04">
+    <!-- Project 06: 전 제품군 48시간 무인 신뢰성 시험 -->
+    <article class="project" id="project-06">
       <div class="project-intro">
         <div>
           <div class="project-context">
-            <span class="project-num">PROJECT 04</span>
+            <span class="project-num">PROJECT 06</span>
             <span>(주)맵퍼스</span>
-            <span class="role-pill">3개 제품군 통합 구축 · 무인 신뢰성 시험 자동화</span>
+            <span class="role-pill">3개 제품군 통합 구축 / 48시간 무인 신뢰성 시험</span>
           </div>
-          <h3>전 제품군(아틀란 PND · 토요타 · 아틀란 모바일) 신뢰성 시험 자동화</h3>
-          <p class="project-summary">장시간 연속 구동 시 발생하는 메모리 누수·크래시와 주행 안내 누락 결함을 검출하기 위해 아틀란 PND, 토요타 내비게이션, 아틀란 모바일 전 제품군을 아우르는 48시간 무인 신뢰성 시험 환경을 구축하고 자동화했습니다.</p>
+          <h3>전 제품군(PND / 토요타 / 모바일) 48시간 무인 신뢰성 시험 자동화</h3>
+          <p class="project-summary">장시간 연속 구동 시 발생하는 메모리 누수, 강제 종료, 주행 안내 누락 결함을 사전에 검출하기 위해 아틀란 PND, 토요타 내비게이션, 아틀란 모바일 3개 제품군을 통합하는 48시간 무인 신뢰성 시험 환경을 구축했습니다.</p>
         </div>
         <div class="outcomes">
-          <div><strong>3개 제품군 통합</strong><span>PND · 토요타 · 모바일 신뢰성 자동화</span></div>
-          <div><strong>48시간 무인 시험</strong><span>OCR · STT 2채널 자동 판정</span></div>
+          <div><strong>3개 제품군 통합</strong><span>PND / 토요타 / 모바일 공통 적용</span></div>
+          <div><strong>48시간 무인 판정</strong><span>OCR(화면) / STT(음성) 2채널</span></div>
         </div>
       </div>
       <div class="project-body">
-        <h4>담당 역할 및 실행 내용</h4>
+        <h4>구현 및 검증 기준</h4>
         <ul>
-          <li><b>전 제품군 신뢰성 시험 체계 구축:</b> 단일 제품에 그치지 않고 아틀란 PND, 토요타 내비게이션, 아틀란 모바일 3개 제품군 전체에 적용 가능한 장시간 신뢰성 시험 시나리오와 자동화 실행 환경을 구성했습니다.</li>
-          <li><b>화면(OCR) 및 음성(STT) 2채널 출력 자동 검증:</b> 주행 시나리오를 반복 재생하면서 OCR로 화면 텍스트 표시 여부를, STT로 음성 안내 출력 여부를 동시 판정해 화면에는 표시되지만 음성이 누락되는 결함까지 검출했습니다.</li>
-          <li><b>프로세스 크래시 및 로그 자동 수집:</b> 대상 프로세스의 PID를 기준으로 비정상 종료를 감지하고, 오류 발생 시점의 화면 캡처와 디버그 로그를 자동으로 묶어 저장하도록 구현해 원인 분석 시간을 줄였습니다.</li>
+          <li><b>화면(OCR)과 음성(STT) 2채널 동시 판정:</b> 주행 시나리오 반복 재생 중 화면 텍스트 표시 여부와 음성 안내 출력 여부를 함께 검증해, 화면은 정상이나 음성이 누락되는 복합 결함까지 잡아냈습니다.</li>
+          <li><b>PID 기반 크래시 감지 및 로그 자동 수집:</b> 대상 프로세스 비정상 종료를 감지하는 즉시 시점 화면 캡처와 디버그 로그를 묶어 저장하도록 구현해 장시간 시험 후 원인 분석 공수를 크게 줄였습니다.</li>
         </ul>
-        <ul class="tags"><li>Python</li><li>OCR</li><li>STT</li><li>48시간 무인 시험</li><li>크래시 감지</li><li>신뢰성 검증</li></ul>
+        <ul class="tags"><li>Python</li><li>OCR</li><li>STT</li><li>48시간 무인 시험</li><li>PID 크래시 감지</li><li>신뢰성 검증</li></ul>
       </div>
     </article>
 
-    <!-- Project 05: 온라인 서버 관리 및 DB 배포 운영 -->
-    <article class="project" id="project-05">
+    <!-- Project 07: 온라인 서버 관리 및 DB 배포 운영 -->
+    <article class="project" id="project-07">
       <div class="project-intro">
         <div>
           <div class="project-context">
-            <span class="project-num">PROJECT 05</span>
+            <span class="project-num">PROJECT 07</span>
             <span>(주)맵퍼스</span>
-            <span class="role-pill">라이브 배포 운영 · 빌드 서버 교체 건의 · 모니터링 자동화</span>
+            <span class="role-pill">배포 주기 2배 확대 / 빌드 서버 교체 건의 / 사전 모니터링 구축</span>
           </div>
-          <h3>온라인 서버 관리, DB 배포 주기 2배 확대 및 OTA 검증</h3>
-          <p class="project-summary">Windows Server와 Linux 라이브 서버의 정기 DB 빌드·배포 및 21CY OTA Diff 검증을 담당했습니다. 빌드 프로세스 자동화와 노후 빌드 서버 교체를 건의해 빌드 시간을 단축함으로써 배포 주기를 연 24회에서 연 48회로 2배 확대했습니다.</p>
+          <h3>온라인 DB 배포 파이프라인 개선, 서버 모니터링 구축 및 OTA 검증</h3>
+          <p class="project-summary">Windows Server와 Linux 라이브 서버의 정기 DB 빌드/배포 및 21CY OTA Diff 검증을 운영했습니다. 빌드 프로세스 자동화와 노후 빌드 서버 교체를 건의해 배포 주기를 연 24회에서 48회로 2배 확대하고, 사전 리소스 감시로 서버 장애를 대폭 줄였습니다.</p>
         </div>
         <div class="outcomes">
           <div><strong>배포 연 24회 → 48회</strong><span>빌드 자동화 및 서버 교체 건의</span></div>
-          <div><strong>장애 연 15회 → 3회 미만</strong><span>서버 리소스 사전 감시 알림</span></div>
+          <div><strong>장애 연 15회 → 3회 미만</strong><span>리소스 임계치(80%) 사전 경고</span></div>
         </div>
       </div>
       <div class="project-body">
-        <h4>담당 역할 및 실행 내용</h4>
+        <h4>구현 및 인프라 개선 내용</h4>
         <ul>
-          <li><b>빌드 서버 교체 건의 및 배포 주기 2배 확대:</b> 기존 연 24회(격주) 주기로 운영되던 정기 DB 빌드·배포의 소요 시간을 줄이기 위해 빌드 자동화 스크립트를 개발하고 빌드 서버 장비 교체를 건의했습니다. 빌드 시간이 단축되면서 배포 주기를 연 48회(주간)로 확대 운영할 수 있는 기반을 마련했습니다.</li>
-          <li><b>21CY OTA 업데이트 검증:</b> OTA 배포 패키지의 Diff 빌드 정합성 및 대상 차량 단말의 실제 업데이트 적용 경로를 검증했습니다.</li>
-          <li><b>서버 상태 사전 모니터링 자동화:</b> PowerShell과 Bash로 빌드 진행 상태 및 서버 CPU·RAM·Disk 사용량을 상시 체크하고, 임계치(80%) 초과 시 담당 부서로 즉시 경고 메일을 발송하는 감시 시스템을 구축해 연간 라이브 서버 장애를 15회 이상에서 3회 미만으로 줄였습니다.</li>
+          <li><b>빌드 자동화 및 노후 서버 교체 건의:</b> 격주(연 24회)로 운영되던 DB 빌드 소요 시간 병목을 분석해 자동화 스크립트를 개발하고 서버 장비 교체를 건의했습니다. 빌드 시간 단축으로 주간(연 48회) 배포 체제의 기반을 마련했습니다.</li>
+          <li><b>21CY OTA 업데이트 검증:</b> OTA 배포 패키지의 Diff 빌드 정합성과 대상 차량 단말의 실제 업데이트 적용 경로를 검증했습니다.</li>
+          <li><b>서버 리소스 사전 감시 알림 구축:</b> PowerShell과 Bash로 빌드 진행 상태 및 CPU/RAM/Disk 사용량을 상시 감시하고, 임계치(80%) 초과 시 담당 부서로 즉시 경고 메일을 발송하도록 구성해 연간 라이브 서버 장애를 15회 이상에서 3회 미만으로 줄였습니다.</li>
         </ul>
-        <ul class="tags"><li>PowerShell</li><li>Bash</li><li>Windows Server</li><li>Linux</li><li>DB 빌드·배포</li><li>OTA Diff 검증</li></ul>
+        <ul class="tags"><li>PowerShell</li><li>Bash</li><li>Windows Server</li><li>Linux</li><li>DB 빌드/배포</li><li>OTA Diff 검증</li></ul>
 
         <figure class="personal-gallery" data-title="온라인 서버 DB 빌드 및 리소스 모니터링 자동화">
           <div class="gallery-slides">
@@ -416,47 +493,51 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
     <div class="section-heading">
       <p class="eyebrow">PERSONAL</p>
       <h2 id="personal-title">개인 프로젝트</h2>
-      <p>업무 밖에서도 긴급 보안 이슈 진단 도구와 자동화 스크립트를 제작·배포하고 있습니다.</p>
+      <p>업무 밖에서도 게임 보안 이슈 대응 도구와 콘텐츠 자동화 스크립트를 직접 제작/배포하고 있습니다.</p>
     </div>
-    <p>사용자 입장에서 겪는 불편이나 소프트웨어 보안 이슈를 발견하면 스크립트와 가이드를 만들어 해결합니다. 다양한 사용자 PC 환경을 고려해 예외 처리를 설계하고 실제 유저 피드백을 반영해 개선했습니다.</p>
+    <p>플레이어 입장에서 겪는 불편이나 소프트웨어 보안 이슈를 발견하면 예외 케이스까지 고려한 스크립트와 가이드를 만들어 해결하고, 실제 유저 피드백을 반영해 개선합니다.</p>
 
-    <h4>보안 진단 및 콘텐츠 자동화 도구</h4>
+    <h4>게임 보안 대응 및 콘텐츠 자동화 도구</h4>
     <div class="card-grid">
-      <!-- Personal 01 -->
-      <article class="small-card" id="personal-01" data-project="니케 PC 런처 보안 진단·차단 스크립트">
-        <span class="card-no">01 · 조회수 26만+ / 추천 145회</span>
-        <h3>니케 PC 런처 해킹 진단·차단 스크립트</h3>
-        <p class="card-subtitle">이슈 인지 3시간 만의 초동 분석 및 PowerShell 도구 배포</p>
-        <p class="card-description">
-          11월 4일 00:30경 승리의 여신: 니케 PC 런처 해킹 소식이 알려지기 시작했을 때 즉시 감염 구조를 분석해, 약 3시간 만인 04:00에 사태 정리 글과 PowerShell 진단·치료 스크립트를 최초 배포했습니다. 일반 런처와 구글 플레이 버전의 레지스트리 설치 경로를 자동 탐색하고, 정상 실행 파일은 보호하면서 64자리 16진수 폴더 내 악성 DLL만 정밀 제거하며 해커 C2 서버 IP 2종을 윈도우 방화벽에서 자동 차단하도록 구현했습니다. 공식 공지가 올라온 12:00까지 유저 질의응답과 환경별 예외 패치를 진행하며 조회수 26만 회, 추천 145회를 기록했습니다.
-        </p>
-        <figure class="personal-gallery" data-title="니케 PC 런처 해킹 진단·차단 스크립트">
-          <div class="gallery-slides">
-            <a class="gallery-open" href="nikke_post.png" target="_blank" rel="noopener" data-type="image" data-caption="새벽 4시 최초 작성한 해킹 사태 정리 및 대처 방안 게시글 (조회수 26만 회 / 추천 145회)" aria-label="커뮤니티 게시글 크게 보기">
-              <img src="nikke_post.png" alt="새벽 4시 최초 작성한 대처 방안 게시글" loading="lazy" decoding="async">
-              <span class="gallery-enlarge">크게 보기</span>
-            </a>
-            <a class="gallery-open" href="nikke_code.png" target="_blank" rel="noopener" data-type="image" data-caption="다중 설치 경로 탐색, 정상 실행 파일 보호 및 C2 IP 방화벽 차단 PowerShell 코드" aria-label="PowerShell 스크립트 코드 크게 보기" hidden="">
-              <img src="nikke_code.png" alt="PowerShell 진단 및 차단 스크립트 코드" loading="lazy" decoding="async">
-              <span class="gallery-enlarge">크게 보기</span>
-            </a>
+      <!-- Personal 01 (Featured Full Width) -->
+      <article class="small-card featured" id="personal-01" data-project="니케 PC 런처 보안 진단/차단 스크립트">
+        <div class="featured-layout">
+          <div>
+            <span class="card-no">01 / 조회수 26만+ / 추천 145회</span>
+            <h3>니케 PC 런처 해킹 진단/차단 스크립트</h3>
+            <p class="card-subtitle">이슈 인지 3시간 만의 초동 분석 및 PowerShell 도구 배포</p>
+            <p class="card-description">
+              11월 4일 00:30경 승리의 여신: 니케 PC 런처 해킹 소식이 알려지기 시작했을 때 감염 구조와 레지스트리 경로를 파악해, 약 3시간 만인 04:00에 사태 정리 글과 PowerShell 진단/차단 스크립트를 배포했습니다. 일반 유저가 수동 조치 중 정상 파일을 지우지 않도록 일반 런처와 구글 플레이 버전의 레지스트리 설치 경로를 자동 분기 탐색하고, 64자리 16진수 폴더 내 악성 DLL만 정밀 제거하며 해커 C2 서버 IP 2종을 윈도우 방화벽에서 자동 차단하도록 예외 처리를 설계했습니다. 공식 공지가 올라온 12:00까지 유저 질의응답과 환경별 패치를 이어가며 조회수 26만 회, 추천 145회를 기록했습니다.
+            </p>
           </div>
-          <figcaption>
-            <span class="gallery-caption">새벽 4시 최초 작성한 해킹 사태 정리 및 대처 방안 게시글 (조회수 26만 회 / 추천 145회)</span>
-            <span class="gallery-controls">
-              <button type="button" class="gallery-prev" aria-label="이전 화면">←</button>
-              <span class="gallery-count" aria-live="polite">1 / 2</span>
-              <button type="button" class="gallery-next" aria-label="다음 화면">→</button>
-            </span>
-          </figcaption>
-        </figure>
+          <figure class="personal-gallery" data-title="니케 PC 런처 해킹 진단/차단 스크립트">
+            <div class="gallery-slides">
+              <a class="gallery-open" href="nikke_post.png" target="_blank" rel="noopener" data-type="image" data-caption="새벽 4시 최초 작성한 해킹 사태 정리 및 대처 방안 게시글 (조회수 26만 회 / 추천 145회)" aria-label="커뮤니티 게시글 크게 보기">
+                <img src="nikke_post.png" alt="새벽 4시 최초 작성한 대처 방안 게시글" loading="lazy" decoding="async">
+                <span class="gallery-enlarge">크게 보기</span>
+              </a>
+              <a class="gallery-open" href="nikke_code.png" target="_blank" rel="noopener" data-type="image" data-caption="다중 설치 경로 탐색, 정상 실행 파일 보호 및 C2 IP 방화벽 차단 PowerShell 코드" aria-label="PowerShell 스크립트 코드 크게 보기" hidden="">
+                <img src="nikke_code.png" alt="PowerShell 진단 및 차단 스크립트 코드" loading="lazy" decoding="async">
+                <span class="gallery-enlarge">크게 보기</span>
+              </a>
+            </div>
+            <figcaption>
+              <span class="gallery-caption">새벽 4시 최초 작성한 해킹 사태 정리 및 대처 방안 게시글 (조회수 26만 회 / 추천 145회)</span>
+              <span class="gallery-controls">
+                <button type="button" class="gallery-prev" aria-label="이전 화면">←</button>
+                <span class="gallery-count" aria-live="polite">1 / 2</span>
+                <button type="button" class="gallery-next" aria-label="다음 화면">→</button>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
       </article>
 
       <!-- Personal 02 -->
-      <article class="small-card" id="personal-02" data-project="음성 인식·화자 분리 자동 자막 생성기">
+      <article class="small-card" id="personal-02" data-project="음성 인식/화자 분리 자동 자막 생성기">
         <span class="card-no">02</span>
-        <h3>음성 인식·화자 분리 자동 자막 생성기</h3>
-        <p class="card-subtitle">Python · STT · 화자 분리 · 번역 모델 파이프라인</p>
+        <h3>음성 인식/화자 분리 자동 자막 생성기</h3>
+        <p class="card-subtitle">Python / STT / 화자 분리 / 번역 모델 파이프라인</p>
         <p class="card-description">
           자막이 없는 일본 애니메이션과 해외 영상을 감상할 때 대사 받아적기와 싱크 조절에 걸리는 시간을 줄이기 위해, 음성 추출부터 화자 분리, 음성 인식, AI 번역을 하나의 흐름으로 연결한 자동 자막 생성 스크립트를 만들었습니다. 영상에서 오디오 트랙을 분리한 뒤 화자 분리 모델로 발화 구간을 나누고, 일본어 음성을 텍스트로 변환해 번역 모델을 거친 뒤 타임코드가 맞춰진 자막 파일(.srt)까지 수작업 없이 자동으로 출력하도록 구성했습니다.
         </p>
@@ -468,7 +549,7 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
         <h3>MORT 기반 인게임 실시간 번역 세팅</h3>
         <p class="card-subtitle">OCR 영역 매핑 최적화 및 커뮤니티 가이드 배포</p>
         <p class="card-description">
-          일본 서버 블레이드&amp;소울 플레이 당시 한국 유저들이 겪는 언어 장벽을 줄이기 위해 화면 문자 인식 도구인 MORT를 활용해 인게임 실시간 번역 환경을 구축했습니다. 해상도별 대화창 인식 영역과 색상 필터값을 조정해 오인식을 줄이고, 설정 파일과 가이드를 커뮤니티에 배포해 많은 유저가 언어 장벽 없이 플레이할 수 있도록 도왔습니다.
+          일본 서버 블레이드 &amp; 소울 플레이 당시 한국 유저들이 겪는 언어 장벽을 줄이기 위해 화면 문자 인식 도구인 MORT를 활용해 인게임 실시간 번역 환경을 구축했습니다. 해상도별 대화창 인식 영역과 색상 필터값을 조정해 오인식을 줄이고, 설정 파일과 가이드를 커뮤니티에 배포해 많은 유저가 언어 장벽 없이 플레이할 수 있도록 도왔습니다.
         </p>
       </article>
     </div>
@@ -527,7 +608,7 @@ footer{background:#17233b;color:#fff;padding:52px 0 30px}footer .eyebrow{color:#
       <a href="tel:01058476422">010-5847-6422</a>
     </div>
   </div>
-  <p class="footer-note">테스트 설계·리딩, 테스트 자동화 개발, 온라인 서버 배포 운영</p>
+  <p class="footer-note">초기 검증 체계 구축, 대용량 로그 분석, 테스트 자동화 개발, 온라인 서버 배포 운영</p>
 </div></footer>
 
 <script>(() => {
